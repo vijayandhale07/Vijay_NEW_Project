@@ -1,6 +1,7 @@
 My First git practice 
 
 Name : Vijaykumar
+Middlename : Babasaheb
 Lastname : Andhale
-
-I am learning git on windows. 
+City : Pune
+Skill : git, devops, aws cloud
